@@ -6,7 +6,7 @@
 |---|---|---|
 | **A** | Servidor Subsonic (Airsonic, Navidrome…) | El disco está en tu biblioteca |
 | **qB** | qBittorrent | Lo tienes en descarga |
-| **♫** | `lastfm_stats.db` de [lastfm_scrobbles](https://github.com/volteret4/lastfm_scrobbles) | Cuántas veces lo has escuchado y cuándo fue la última |
+| **♫** | `lastfm_stats.db` de [scrobbles](https://github.com/volteret4/scrobbles) | Cuántas veces lo has escuchado y cuándo fue la última |
 | **M** | `library.db` de [mixxx_info](https://github.com/volteret4/mixxx_info) | Cuántas canciones suyas tienes en tu carpeta de DJ |
 
 Todas son opcionales: empieza con una y añade las demás cuando quieras. Sin disco, responde por artista.
@@ -65,6 +65,6 @@ La API admite peticiones desde cualquier origen (CORS), porque la consultan webs
 
 El cruce de nombres no distingue mayúsculas, acentos ni puntuación, y acepta que uno contenga al otro («Kid A» y «Kid A (Remastered)»).
 
-## Parte de REPEAT-ONE
+## Parte de tumtumpa
 
-Este servicio es uno de los módulos de [REPEAT-ONE](https://volteret4.github.io/repeat-one-web/); allí lo usan dieta sonora, los charts, discografía gaps o discos pendientes. Funciona igual por separado.
+Este servicio es uno de los módulos de [tumtumpa](https://volteret4.github.io/tumtumpa-web/); allí lo usan dieta sonora, los charts, discografía gaps o discos pendientes. Funciona igual por separado.
