@@ -2,6 +2,8 @@
 
 ¿Tengo este disco? ¿Lo he escuchado? Una pequeña API que responde por cada artista y disco, y un script que cualquier web puede cargar para pintar la respuesta como iconos al lado de cada disco.
 
+**[Instalación](#instalación)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/ya_lo_tengo/)
+
 | Icono | Fuente | Qué dice |
 |---|---|---|
 | **A** | Servidor Subsonic (Airsonic, Navidrome…) | El disco está en tu biblioteca |
@@ -39,6 +41,10 @@ curl 'http://localhost:8780/api/owned?artist=Radiohead&album=Kid%20A'
 `null` significa que esa fuente no está configurada; `false`, que está pero no lo tiene.
 
 Sin Docker: `pip install -r requirements.txt`, exporta las variables de `.env` y lanza `python app.py` (con `LASTFM_DB` y `MIXXX_DB` apuntando a los ficheros).
+
+## Uso
+
+Hay dos formas de usarlo: cargar el script en una web tuya para que pinte los [iconos](#iconos-en-tus-webs), o preguntar directamente a la [API](#api).
 
 ## Iconos en tus webs
 
